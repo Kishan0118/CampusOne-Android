@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CampusOne" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:colorPrimary">#FF6200EE</item>
+    </style>
+</resources>
